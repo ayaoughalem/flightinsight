@@ -1,0 +1,52 @@
+{
+ "k": 5,
+ "silhouette": {
+  "3": 0.4101035699454287,
+  "4": 0.3198903446851075,
+  "5": 0.41079161260157904,
+  "6": 0.3581107538442393,
+  "7": 0.37716377813039514
+ },
+ "summary": [
+  {
+   "cluster_name": "A\u00e9roports moyens, plut\u00f4t ponctuels",
+   "aeroports": 7,
+   "vols_moyens": 2654.714,
+   "retard_depart_moyen": 4.801,
+   "taux_retard": 0.137,
+   "taux_annulation": 0.005
+  },
+  {
+   "cluster_name": "A\u00e9roports r\u00e9gionaux",
+   "aeroports": 52,
+   "vols_moyens": 1030.019,
+   "retard_depart_moyen": 7.831,
+   "taux_retard": 0.166,
+   "taux_annulation": 0.017
+  },
+  {
+   "cluster_name": "Grands hubs",
+   "aeroports": 24,
+   "vols_moyens": 6736.292,
+   "retard_depart_moyen": 10.89,
+   "taux_retard": 0.203,
+   "taux_annulation": 0.016
+  },
+  {
+   "cluster_name": "Petits a\u00e9roports tr\u00e8s fluides",
+   "aeroports": 3,
+   "vols_moyens": 493.667,
+   "retard_depart_moyen": 1.243,
+   "taux_retard": 0.106,
+   "taux_annulation": 0.001
+  },
+  {
+   "cluster_name": "Sous tension (retards \u00e9lev\u00e9s)",
+   "aeroports": 20,
+   "vols_moyens": 956.65,
+   "retard_depart_moyen": 11.535,
+   "taux_retard": 0.206,
+   "taux_annulation": 0.027
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1797432638060,"sparkVersion":"4.3.0","uid":"OneHotEncoder_17e473fe23be","paramMap":{"dropLast":false,"handleInvalid":"keep","inputCols":["AIRLINE_IDX"],"outputCols":["AIRLINE_OHE"]},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_17e473fe23be__output"}}

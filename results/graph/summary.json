@@ -1,0 +1,47 @@
+{
+ "vertices": 322,
+ "edges": 4461,
+ "components": 1,
+ "top_pagerank": [
+  {
+   "IATA_CODE": "ATL",
+   "pagerank": 0.06183
+  },
+  {
+   "IATA_CODE": "ORD",
+   "pagerank": 0.05288
+  },
+  {
+   "IATA_CODE": "DFW",
+   "pagerank": 0.04495
+  },
+  {
+   "IATA_CODE": "DEN",
+   "pagerank": 0.03409
+  },
+  {
+   "IATA_CODE": "LAX",
+   "pagerank": 0.02882
+  },
+  {
+   "IATA_CODE": "IAH",
+   "pagerank": 0.02457
+  },
+  {
+   "IATA_CODE": "SFO",
+   "pagerank": 0.02449
+  },
+  {
+   "IATA_CODE": "PHX",
+   "pagerank": 0.0224
+  },
+  {
+   "IATA_CODE": "MSP",
+   "pagerank": 0.02199
+  },
+  {
+   "IATA_CODE": "SLC",
+   "pagerank": 0.02118
+  }
+ ]
+}

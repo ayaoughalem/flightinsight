@@ -1,0 +1,47 @@
+{
+ "rows": 294138,
+ "repeat": 3,
+ "tests": [
+  {
+   "name": "RDD \u00b7 reduceByKey",
+   "seconds": 1.0786,
+   "note": "agr\u00e9gation locale (combiner) avant le shuffle"
+  },
+  {
+   "name": "RDD \u00b7 groupByKey",
+   "seconds": 0.9014,
+   "note": "tout est envoy\u00e9 au shuffle : \u00e0 \u00e9viter"
+  },
+  {
+   "name": "DataFrame",
+   "seconds": 0.3209,
+   "note": "optimiseur Catalyst + ex\u00e9cution Tungsten (JVM)"
+  },
+  {
+   "name": "Spark SQL",
+   "seconds": 0.2606,
+   "note": "m\u00eame plan optimis\u00e9 que le DataFrame"
+  }
+ ],
+ "io": [
+  {
+   "name": "Parquet",
+   "seconds": 0.2223
+  },
+  {
+   "name": "CSV (avec inferSchema)",
+   "seconds": 1.29
+  }
+ ],
+ "cache": [
+  {
+   "name": "Sans cache",
+   "seconds": 0.1886
+  },
+  {
+   "name": "Avec cache()",
+   "seconds": 0.1806
+  }
+ ],
+ "partitions": 2
+}

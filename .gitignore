@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+# flux temps reel (regenere a chaque session)
+data/stream/incoming/
+data/stream/output/
+data/stream/checkpoints/
+data/stream/logs/
+data/stream/STOP
+# CSV Kaggle d'origine (lourds, facultatifs)
+data/raw/kaggle/
+# metastore / artefacts Spark locaux
+spark-warehouse/
+metastore_db/
+derby.log
+# interface React : dependances (web/dist est conserve : aucun Node requis pour lancer)
+web/node_modules/
+.pytest_cache/
+.env
+.vscode/
